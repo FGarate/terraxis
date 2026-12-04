@@ -1,6 +1,7 @@
 ---
 title: "Terraxis — SIG y análisis territorial"
 pagetitle: "Terraxis · SIG y análisis territorial"
+image: img/terraxis_logo_horizontal.png
 description: "Análisis territorial, SIG, teledetección y gestión del riesgo de desastres para municipios, agro y sector forestal del Biobío."
 ---
 
