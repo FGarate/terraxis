@@ -13,16 +13,6 @@ website:
   image: img/terraxis_portada_linkedin.png
   # Etiquetas Open Graph: LinkedIn y WhatsApp muestran título, resumen e imagen.
   open-graph: true
-  navbar:
-    logo: img/terraxis_simbolo_transparente.svg
-    title: "Terraxis"
-    right:
-      - href: "#servicios"
-        text: Servicios
-      - href: "#para-quien"
-        text: Para quién
-      - href: "#contacto"
-        text: Contacto
   page-footer:
     center: "© 2026 Terraxis SpA · Región del Biobío, Chile"
 
@@ -31,5 +21,5 @@ format:
     theme: [cosmo, estilos.scss]
     lang: es
     toc: false
-    page-layout: full
+    page-layout: article
     title-block-banner: false
