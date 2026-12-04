@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Terraxis — SIG y análisis territorial",
+    "section": "",
+    "text": "Análisis territorial, SIG, teledetección y gestión del riesgo de desastres —incendios, remociones en masa e inundaciones— y suelos, para municipios, el agro y el sector forestal de la Región del Biobío.\n\nContacto en LinkedIn"
+  },
+  {
+    "objectID": "PLAN_PUBLICACION.html",
+    "href": "PLAN_PUBLICACION.html",
+    "title": "Plan de publicación — sitio de Terraxis SpA",
+    "section": "",
+    "text": "Creado 04-12-2026 por Claude Code. Nada de esto está hecho: cada paso marcado con «sí» espera la aprobación explícita de Francisco. Hoy el sitio existe solo en local (Documentos\\Terraxis_web, rama master, sin remoto).\n\n\n\n\n\n\n\n\n\n\n\n\nBlog_Francisco_Garate\nTerraxis_web\n\n\n\n\nGenerador\nQuarto (website)\nQuarto (website), una sola página\n\n\nPublicación\nGitHub Actions → rama gh-pages en cada push a master\nIgual (.github/workflows/publish.yml, sin instalar R: no hay código R)\n\n\nDominio\nfgarate.github.io/Blog_Francisco_Garate/, sin dominio propio\nPropuesta: fgarate.github.io/terraxis/\n\n\n\n\n\n\n\nNombre del repo en GitHub → define la URL. Recomendado: FGarate/terraxis (público) → https://fgarate.github.io/terraxis/. El site-url de _quarto.yml ya está escrito así; si se elige otro nombre, se cambia esa línea. Alternativa: FGarate/Terraxis_web → fgarate.github.io/Terraxis_web/.\nDominio propio (opcional, después). terraxis.cl habría que verificarlo en NIC Chile y pagarlo; con él se agrega un archivo CNAME y un registro DNS. No hace falta para LinkedIn: basta la URL de GitHub.\nContacto. Hoy el botón lleva a la página de LinkedIn de Terraxis. No se puso ningún correo ni teléfono: si se quiere uno (p. ej. un correo de Terraxis), Francisco lo indica y se agrega.\n\n\n\n\n\nFrancisco revisa el sitio en local (_site\\index.html, o quarto preview en la carpeta). Cambios de texto, aquí.\n«sí» → crear el repo público en GitHub (lo crea Francisco en github.com/new, sin README, o Claude con su sesión del navegador). No hay gh en este PC.\n«sí» → git remote add origin https://github.com/FGarate/terraxis.git y git push -u origin master. Ese push publica: el workflow crea la rama gh-pages.\nEn GitHub: Settings → Pages → Source «Deploy from a branch», rama gh-pages, carpeta / (root) (como el blog). Y Settings → Actions → General → «Read and write permissions» si el workflow falla al empujar.\nComprobar que https://fgarate.github.io/terraxis/ responde y que la vista previa de LinkedIn muestra la portada.\nEn LinkedIn (página terraxis-spa): Editar página → Sitio web → la URL; desmarcar «Mi empresa no tiene sitio web». Luego invitar a Pamela a seguir la página y, cuando la siga, hacerla superadministradora.\n\n\n\n\nEl push a GitHub es una publicación (igual que en el blog): cada cambio posterior en master también publica. Para trabajar sin publicar, usar otra rama. La pausa de GitLab no afecta a este repo (va a GitHub), pero el push sigue pidiendo «sí»."
+  },
+  {
+    "objectID": "PLAN_PUBLICACION.html#receta-copiada-del-blog",
+    "href": "PLAN_PUBLICACION.html#receta-copiada-del-blog",
+    "title": "Plan de publicación — sitio de Terraxis SpA",
+    "section": "",
+    "text": "Blog_Francisco_Garate\nTerraxis_web\n\n\n\n\nGenerador\nQuarto (website)\nQuarto (website), una sola página\n\n\nPublicación\nGitHub Actions → rama gh-pages en cada push a master\nIgual (.github/workflows/publish.yml, sin instalar R: no hay código R)\n\n\nDominio\nfgarate.github.io/Blog_Francisco_Garate/, sin dominio propio\nPropuesta: fgarate.github.io/terraxis/"
+  },
+  {
+    "objectID": "PLAN_PUBLICACION.html#decisiones-para-francisco",
+    "href": "PLAN_PUBLICACION.html#decisiones-para-francisco",
+    "title": "Plan de publicación — sitio de Terraxis SpA",
+    "section": "",
+    "text": "Nombre del repo en GitHub → define la URL. Recomendado: FGarate/terraxis (público) → https://fgarate.github.io/terraxis/. El site-url de _quarto.yml ya está escrito así; si se elige otro nombre, se cambia esa línea. Alternativa: FGarate/Terraxis_web → fgarate.github.io/Terraxis_web/.\nDominio propio (opcional, después). terraxis.cl habría que verificarlo en NIC Chile y pagarlo; con él se agrega un archivo CNAME y un registro DNS. No hace falta para LinkedIn: basta la URL de GitHub.\nContacto. Hoy el botón lleva a la página de LinkedIn de Terraxis. No se puso ningún correo ni teléfono: si se quiere uno (p. ej. un correo de Terraxis), Francisco lo indica y se agrega."
+  },
+  {
+    "objectID": "PLAN_PUBLICACION.html#pasos-en-orden",
+    "href": "PLAN_PUBLICACION.html#pasos-en-orden",
+    "title": "Plan de publicación — sitio de Terraxis SpA",
+    "section": "",
+    "text": "Francisco revisa el sitio en local (_site\\index.html, o quarto preview en la carpeta). Cambios de texto, aquí.\n«sí» → crear el repo público en GitHub (lo crea Francisco en github.com/new, sin README, o Claude con su sesión del navegador). No hay gh en este PC.\n«sí» → git remote add origin https://github.com/FGarate/terraxis.git y git push -u origin master. Ese push publica: el workflow crea la rama gh-pages.\nEn GitHub: Settings → Pages → Source «Deploy from a branch», rama gh-pages, carpeta / (root) (como el blog). Y Settings → Actions → General → «Read and write permissions» si el workflow falla al empujar.\nComprobar que https://fgarate.github.io/terraxis/ responde y que la vista previa de LinkedIn muestra la portada.\nEn LinkedIn (página terraxis-spa): Editar página → Sitio web → la URL; desmarcar «Mi empresa no tiene sitio web». Luego invitar a Pamela a seguir la página y, cuando la siga, hacerla superadministradora."
+  },
+  {
+    "objectID": "PLAN_PUBLICACION.html#regla-vigente",
+    "href": "PLAN_PUBLICACION.html#regla-vigente",
+    "title": "Plan de publicación — sitio de Terraxis SpA",
+    "section": "",
+    "text": "El push a GitHub es una publicación (igual que en el blog): cada cambio posterior en master también publica. Para trabajar sin publicar, usar otra rama. La pausa de GitLab no afecta a este repo (va a GitHub), pero el push sigue pidiendo «sí»."
+  }
+]
