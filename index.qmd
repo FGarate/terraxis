@@ -1,0 +1,103 @@
+---
+title: "Terraxis — Análisis territorial y SIG"
+pagetitle: "Terraxis · Análisis territorial, SIG y gestión del riesgo"
+description: "Análisis territorial, SIG, teledetección y gestión del riesgo de desastres para municipios, agro y sector forestal del Biobío."
+---
+
+<!-- Portada de una página. Reglas de contenido: todo en español, «SIG» y no «GIS»,
+     no nombrar otros proyectos ni licitaciones en curso. -->
+
+::: {.portada}
+::: {.interior}
+::: {.texto}
+<h1>Terra<span class="xis">xis</span></h1>
+<p class="descriptor">SIG y análisis territorial</p>
+<p class="lema">Análisis territorial, sistemas de información geográfica y gestión del riesgo de desastres
+para municipios, el agro y el sector forestal de la Región del Biobío.</p>
+<a class="boton" href="#contacto">Conversemos</a>
+<a class="boton secundario" href="#servicios">Ver servicios</a>
+:::
+::: {.simbolo}
+![](img/terraxis_simbolo_transparente.svg){fig-alt="Símbolo de Terraxis: una esfera con cordillera, bosque y horizontes del suelo, rodeada por un anillo."}
+:::
+:::
+:::
+
+::: {#servicios .seccion}
+::: {.interior}
+## Qué hacemos
+
+Convertimos datos del territorio en mapas, indicadores y herramientas que sirven para decidir: dónde está el
+riesgo, qué suelo hay bajo un predio, cómo cambió una cuenca.
+
+::: {.tarjetas}
+::: {.tarjeta}
+### Análisis territorial
+Diagnósticos de comunas, cuencas y predios: uso del suelo, accesos, población expuesta y cartografía base para
+planificar.
+:::
+
+::: {.tarjeta}
+### SIG y bases de datos espaciales
+Diseño y ordenamiento de bases de datos geográficas, cartografía temática y visores web para consultar la
+información sin software especializado.
+:::
+
+::: {.tarjeta .tele}
+### Teledetección
+Imágenes satelitales para seguir vegetación, áreas quemadas, humedad y cambios de cobertura, procesadas en
+Google Earth Engine y R.
+:::
+
+::: {.tarjeta .riesgo}
+### Gestión del riesgo de desastres
+Amenaza, exposición y vulnerabilidad frente a **incendios forestales, remociones en masa e inundaciones**, con
+mapas de riesgo que apoyan la prevención y la respuesta.
+:::
+
+::: {.tarjeta .suelos}
+### Suelos
+Mapeo digital de suelos y sitios, erosión (RUSLE), carbono orgánico y aptitud de uso, a partir de calicatas,
+covariables y modelos espaciales.
+:::
+:::
+:::
+:::
+
+::: {#para-quien .seccion .fondo-claro}
+::: {.interior}
+## Para quién
+
+::: {.publicos}
+::: {.publico}
+### Municipios
+Cartografía de riesgo, catastros territoriales y herramientas SIG para equipos de emergencia, planificación y
+medio ambiente.
+:::
+
+::: {.publico}
+### Agro
+Lectura de suelos y del predio, seguimiento satelital de cultivos y praderas, y apoyo a decisiones de manejo.
+:::
+
+::: {.publico}
+### Sector forestal
+Suelos y sitios forestales, productividad, prevención de incendios y análisis de daño tras un evento.
+:::
+:::
+
+<p class="herramientas">Trabajamos con R, QGIS, Google Earth Engine y aplicaciones R Shiny, con cerca de 20 años
+de experiencia en el sector forestal y territorial del centro-sur de Chile.</p>
+:::
+:::
+
+::: {#contacto .seccion .contacto}
+::: {.interior}
+## Contacto
+
+Terraxis SpA · Región del Biobío, Chile.<br>
+Cuéntenos qué territorio o problema quiere mirar y le proponemos cómo abordarlo.
+
+<a class="boton" href="https://www.linkedin.com/company/terraxis-spa/">Escríbanos en LinkedIn</a>
+:::
+:::

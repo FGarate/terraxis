@@ -1,0 +1,35 @@
+# Sitio de Terraxis SpA — misma receta que Blog_Francisco_Garate:
+# Quarto (website) + GitHub Actions que publica en la rama gh-pages en cada push a master.
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Terraxis"
+  description: "Análisis territorial, SIG y gestión del riesgo de desastres para municipios, agro y sector forestal del Biobío."
+  # site-url se fija cuando Francisco apruebe el nombre del repo o el dominio (ver PLAN_PUBLICACION.md).
+  site-url: https://fgarate.github.io/terraxis/
+  favicon: img/terraxis_simbolo.svg
+  image: img/terraxis_portada_linkedin.png
+  # Etiquetas Open Graph: LinkedIn y WhatsApp muestran título, resumen e imagen.
+  open-graph: true
+  navbar:
+    logo: img/terraxis_simbolo_transparente.svg
+    title: "Terraxis"
+    right:
+      - href: "#servicios"
+        text: Servicios
+      - href: "#para-quien"
+        text: Para quién
+      - href: "#contacto"
+        text: Contacto
+  page-footer:
+    center: "© 2026 Terraxis SpA · Región del Biobío, Chile"
+
+format:
+  html:
+    theme: [cosmo, estilos.scss]
+    lang: es
+    toc: false
+    page-layout: full
+    title-block-banner: false

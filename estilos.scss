@@ -1,0 +1,103 @@
+/*-- scss:defaults --*/
+// Paleta oficial de Terraxis (Terraxis/marca/generar_logo_terraxis.py).
+$tx-bosque: #2C5F2D;
+$tx-musgo:  #97BC62;
+$tx-oscuro: #1A3C28;
+$tx-ambar:  #D4890A;
+$tx-azul:   #2471A3;
+$tx-claro:  #F5F7F0;
+$tx-gris:   #64748B;
+
+$primary: $tx-bosque;
+$link-color: $tx-azul;
+$body-color: #1f2a24;
+$body-bg: #ffffff;
+$navbar-bg: #ffffff;
+$navbar-fg: $tx-oscuro;
+$navbar-hl: $tx-ambar;
+$footer-bg: $tx-oscuro;
+$footer-fg: #dfe8d6;
+$font-family-sans-serif: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+// Las secciones ocupan todo el ancho; el contenido se centra en 1080 px.
+.seccion { padding: 4rem 1rem; }
+.seccion > .interior { max-width: 1080px; margin: 0 auto; }
+.seccion h2 {
+  color: $tx-oscuro; font-weight: 700; margin-top: 0; border-bottom: none;
+}
+.seccion h2::after {
+  content: ""; display: block; width: 56px; height: 4px; margin-top: .6rem;
+  background: $tx-ambar; border-radius: 2px;
+}
+
+// Portada: fondo bosque oscuro con curvas de nivel, como la portada de LinkedIn.
+.portada {
+  background-color: $tx-oscuro;
+  background-image:
+    repeating-linear-gradient(172deg, transparent 0 26px, rgba(151,188,98,.13) 26px 28px);
+  color: #fff; padding: 5rem 1rem 4.5rem;
+}
+.portada .interior {
+  max-width: 1080px; margin: 0 auto;
+  display: flex; gap: 3rem; align-items: center; flex-wrap: wrap;
+}
+.portada .texto { flex: 1 1 420px; }
+.portada .simbolo { flex: 0 0 240px; max-width: 240px; }
+.portada h1 {
+  font-size: clamp(2.4rem, 6vw, 3.6rem); font-weight: 700; margin: 0; color: #fff;
+}
+.portada h1 .xis { color: $tx-ambar; }
+.portada .descriptor {
+  letter-spacing: .18em; text-transform: uppercase; color: $tx-musgo;
+  font-size: .95rem; margin: .4rem 0 1.4rem;
+}
+.portada .lema { font-size: 1.25rem; line-height: 1.55; max-width: 38em; }
+.boton {
+  display: inline-block; margin-top: 1.6rem; padding: .7rem 1.4rem; border-radius: 6px;
+  background: $tx-ambar; color: #fff !important; font-weight: 600; text-decoration: none;
+}
+.boton:hover { background: darken($tx-ambar, 8%); }
+.boton.secundario { background: transparent; border: 2px solid $tx-musgo; margin-left: .6rem; }
+
+// Tarjetas de servicios.
+.tarjetas {
+  display: grid; gap: 1.2rem; margin-top: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+.tarjeta {
+  background: #fff; border: 1px solid #e3e8dc; border-top: 5px solid $tx-bosque;
+  border-radius: 8px; padding: 1.3rem 1.3rem 1rem;
+}
+.tarjeta h3 { font-size: 1.12rem; color: $tx-bosque; margin: 0 0 .5rem; }
+.tarjeta p { margin: 0; color: #3b463f; }
+.tarjeta.riesgo  { border-top-color: $tx-ambar; }
+.tarjeta.tele    { border-top-color: $tx-azul; }
+.tarjeta.suelos  { border-top-color: #8C5A2E; }
+
+.fondo-claro { background: $tx-claro; }
+
+// Para quién: tres columnas con una banda de color a la izquierda.
+.publicos {
+  display: grid; gap: 1.5rem; margin-top: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.publico { border-left: 4px solid $tx-musgo; padding-left: 1rem; }
+.publico h3 { font-size: 1.1rem; color: $tx-oscuro; margin: 0 0 .4rem; }
+
+.herramientas { color: $tx-gris; margin-top: 2rem; font-size: .98rem; }
+
+.contacto { background: $tx-bosque; color: #fff; text-align: center; }
+.contacto h2 { color: #fff; }
+.contacto h2::after { margin-left: auto; margin-right: auto; }
+.contacto p { font-size: 1.1rem; max-width: 40em; margin: 0 auto; }
+
+// Quarto deja margen arriba del contenido principal: se quita para que la portada toque la barra.
+#quarto-content main.content { margin-top: 0; padding-top: 0; }
+#title-block-header { display: none; }
+
+@media (max-width: 600px) {
+  .portada { padding: 3rem 1rem; }
+  .portada .simbolo { flex-basis: 160px; max-width: 160px; }
+  .boton.secundario { margin-left: 0; }
+}

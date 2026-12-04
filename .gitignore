@@ -1,0 +1,11 @@
+# Configuración de IA
+.claude
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+# Quarto — cache y salida de build (la publica el workflow en la rama gh-pages)
+/.quarto/
+/_site/
+
+**/*.quarto_ipynb
