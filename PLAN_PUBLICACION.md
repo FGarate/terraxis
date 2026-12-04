@@ -1,7 +1,9 @@
 # Plan de publicación — sitio de Terraxis SpA
 
-> Creado 04-12-2026 por Claude Code. **Nada de esto está hecho**: cada paso marcado con «sí» espera la aprobación
-> explícita de Francisco. Hoy el sitio existe solo en local (`Documentos\Terraxis_web`, rama `master`, sin remoto).
+> Creado 04-12-2026 por Claude Code. **Publicado el 04-12-2026** con el «sí» de Francisco: repo público
+> `github.com/FGarate/terraxis`, sitio en **https://fgarate.github.io/terraxis/** (Pages desde `gh-pages`).
+> Primera ejecución: Quarto exige que `gh-pages` exista antes; se creó vacía y se volvió a correr la Action.
+> Pendiente: poner la URL en la página de LinkedIn e invitar a Pamela (paso 6). Dominio propio: sin decidir.
 
 ## Receta (copiada del blog)
 
